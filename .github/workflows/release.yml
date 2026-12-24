@@ -45,11 +45,11 @@ jobs:
             archive: tar.gz
           # Linux
           - target: x86_64-unknown-linux-musl
-            os: ubuntu-latest
+            os: self-hosted
             archive: tar.gz
             musl: true
           - target: aarch64-unknown-linux-gnu
-            os: ubuntu-latest
+            os: self-hosted
             archive: tar.gz
             cross: true
           # Windows
