@@ -12,7 +12,7 @@ permissions:
 jobs:
   update-next-release:
     if: github.event.pull_request.merged == true
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     steps:
       - name: Update Next Release PR
         env:

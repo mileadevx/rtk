@@ -6,7 +6,7 @@ on:
 
 jobs:
   check-target:
-    runs-on: [self-hosted, linux, x64]
+    runs-on: ${{ vars.CI_LINUX_RUNNER || 'ubuntu-latest' }}
     permissions: {}
     # Skip develop→master PRs (maintainer releases)
     if: >-
